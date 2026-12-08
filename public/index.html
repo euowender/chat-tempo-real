@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chat Tempo Real</title>
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<main>
+  <h1>Chat Tempo Real</h1>
+  <section id="auth">
+    <h2>Entrar</h2>
+    <input id="identifier" placeholder="username ou e-mail" />
+    <input id="password" type="password" placeholder="senha" />
+    <button id="loginBtn">Entrar</button>
+    <h3>Criar conta</h3>
+    <input id="regUsername" placeholder="username" />
+    <input id="regEmail" placeholder="e-mail" />
+    <input id="regPassword" type="password" placeholder="senha (mín. 6)" />
+    <button id="registerBtn">Registrar</button>
+    <p id="authError" class="error"></p>
+  </section>
+  <section id="chat" hidden>
+    <p>Logado como <strong id="me"></strong> <button id="logoutBtn">Sair</button></p>
+    <div class="layout">
+      <aside>
+        <h2>Salas</h2>
+        <input id="roomName" placeholder="nome da sala" />
+        <label><input type="checkbox" id="roomPrivate" /> privada</label>
+        <button id="createRoomBtn">Criar sala</button>
+        <ul id="rooms"></ul>
+        <h3>Online na sala</h3>
+        <ul id="presence"></ul>
+      </aside>
+      <div class="panel">
+        <h2 id="roomTitle">Escolha uma sala</h2>
+        <div id="messages"></div>
+        <p id="typing"></p>
+        <input id="messageInput" placeholder="Escreva uma mensagem..." />
+        <button id="sendBtn">Enviar</button>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

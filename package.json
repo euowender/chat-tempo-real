@@ -1,0 +1,38 @@
+{
+  "name": "chat-tempo-real",
+  "version": "1.0.0",
+  "description": "Chat em tempo real multi-salas com WebSocket, presen\u00e7a, rea\u00e7\u00f5es e recibos de leitura \u2014 Node + TypeScript + SQLite.",
+  "private": true,
+  "license": "MIT",
+  "author": "Wender",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/server.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "load-test": "tsx scripts/load-test.ts"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "express": "^4.21.2",
+    "jose": "^6.1.0",
+    "ws": "^8.18.0",
+    "zod": "^3.25.67"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.15.0",
+    "@types/supertest": "^6.0.3",
+    "@types/ws": "^8.5.13",
+    "supertest": "^7.1.4",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}
